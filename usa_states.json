@@ -1,0 +1,282 @@
+[
+  {
+    "stateAbbreviation": "AL",
+    "stateId": 1,
+    "stateName": "Alabama"
+  },
+  {
+    "stateAbbreviation": "MO",
+    "stateId": 2,
+    "stateName": "Missouri"
+  },
+  {
+    "stateAbbreviation": "AK",
+    "stateId": 3,
+    "stateName": "Alaska"
+  },
+  {
+    "stateAbbreviation": "MT",
+    "stateId": 4,
+    "stateName": "Montana"
+  },
+  {
+    "stateAbbreviation": "AZ",
+    "stateId": 5,
+    "stateName": "Arizona"
+  },
+  {
+    "stateAbbreviation": "NE",
+    "stateId": 6,
+    "stateName": "Nebraska"
+  },
+  {
+    "stateAbbreviation": "AR",
+    "stateId": 7,
+    "stateName": "Arkansas"
+  },
+  {
+    "stateAbbreviation": "NV",
+    "stateId": 8,
+    "stateName": "Nevada"
+  },
+  {
+    "stateAbbreviation": "CA",
+    "stateId": 9,
+    "stateName": "California"
+  },
+  {
+    "stateAbbreviation": "NH",
+    "stateId": 10,
+    "stateName": "New Hampshire"
+  },
+  {
+    "stateAbbreviation": "CO",
+    "stateId": 11,
+    "stateName": "Colorado"
+  },
+  {
+    "stateAbbreviation": "NJ",
+    "stateId": 12,
+    "stateName": "New Jersey"
+  },
+  {
+    "stateAbbreviation": "CT",
+    "stateId": 13,
+    "stateName": "Connecticut"
+  },
+  {
+    "stateAbbreviation": "NM",
+    "stateId": 14,
+    "stateName": "New Mexico"
+  },
+  {
+    "stateAbbreviation": "DE",
+    "stateId": 15,
+    "stateName": "Delaware"
+  },
+  {
+    "stateAbbreviation": "NY",
+    "stateId": 16,
+    "stateName": "New York"
+  },
+  {
+    "stateAbbreviation": "DC",
+    "stateId": 17,
+    "stateName": "Columbia"
+  },
+  {
+    "stateAbbreviation": "NC",
+    "stateId": 18,
+    "stateName": "North Carolina"
+  },
+  {
+    "stateAbbreviation": "FL",
+    "stateId": 19,
+    "stateName": "Florida"
+  },
+  {
+    "stateAbbreviation": "ND",
+    "stateId": 20,
+    "stateName": "North Dakota"
+  },
+  {
+    "stateAbbreviation": "GA",
+    "stateId": 21,
+    "stateName": "Georgia"
+  },
+  {
+    "stateAbbreviation": "OH",
+    "stateId": 22,
+    "stateName": "Ohio"
+  },
+  {
+    "stateAbbreviation": "OK",
+    "stateId": 23,
+    "stateName": "Oklahoma"
+  },
+  {
+    "stateAbbreviation": "OR",
+    "stateId": 24,
+    "stateName": "Oregon"
+  },
+  {
+    "stateAbbreviation": "HI",
+    "stateId": 25,
+    "stateName": "Hawaii"
+  },
+  {
+    "stateAbbreviation": "PA",
+    "stateId": 26,
+    "stateName": "Pennsylvania"
+  },
+  {
+    "stateAbbreviation": "ID",
+    "stateId": 27,
+    "stateName": "Idaho"
+  },
+  {
+    "stateAbbreviation": "RI",
+    "stateId": 28,
+    "stateName": "Rhode Island"
+  },
+  {
+    "stateAbbreviation": "IL",
+    "stateId": 29,
+    "stateName": "Illinois"
+  },
+  {
+    "stateAbbreviation": "SC",
+    "stateId": 30,
+    "stateName": "South Carolina"
+  },
+  {
+    "stateAbbreviation": "IN",
+    "stateId": 31,
+    "stateName": "Indiana"
+  },
+  {
+    "stateAbbreviation": "SD",
+    "stateId": 32,
+    "stateName": "South Dakota"
+  },
+  {
+    "stateAbbreviation": "IA",
+    "stateId": 33,
+    "stateName": "Iowa"
+  },
+  {
+    "stateAbbreviation": "TN",
+    "stateId": 34,
+    "stateName": "Tennessee"
+  },
+  {
+    "stateAbbreviation": "KS",
+    "stateId": 35,
+    "stateName": "Kansas"
+  },
+  {
+    "stateAbbreviation": "TX",
+    "stateId": 36,
+    "stateName": "Texas"
+  },
+  {
+    "stateAbbreviation": "KY",
+    "stateId": 37,
+    "stateName": "Kentucky"
+  },
+  {
+    "stateAbbreviation": "UT",
+    "stateId": 38,
+    "stateName": "Utah"
+  },
+  {
+    "stateAbbreviation": "LA",
+    "stateId": 39,
+    "stateName": "Louisiana"
+  },
+  {
+    "stateAbbreviation": "VT",
+    "stateId": 40,
+    "stateName": "Vermont"
+  },
+  {
+    "stateAbbreviation": "ME",
+    "stateId": 41,
+    "stateName": "Maine"
+  },
+  {
+    "stateAbbreviation": "VA",
+    "stateId": 42,
+    "stateName": "Virginia"
+  },
+  {
+    "stateAbbreviation": "MD",
+    "stateId": 43,
+    "stateName": "Maryland"
+  },
+  {
+    "stateAbbreviation": "WA",
+    "stateId": 44,
+    "stateName": "Washington"
+  },
+  {
+    "stateAbbreviation": "MA",
+    "stateId": 45,
+    "stateName": "Massachusetts"
+  },
+  {
+    "stateAbbreviation": "WV",
+    "stateId": 46,
+    "stateName": "West Virginia"
+  },
+  {
+    "stateAbbreviation": "MI",
+    "stateId": 47,
+    "stateName": "Michigan"
+  },
+  {
+    "stateAbbreviation": "WI",
+    "stateId": 48,
+    "stateName": "Wisconsin"
+  },
+  {
+    "stateAbbreviation": "MN",
+    "stateId": 49,
+    "stateName": "Minnesota"
+  },
+  {
+    "stateAbbreviation": "WY",
+    "stateId": 50,
+    "stateName": "Wyoming"
+  },
+  {
+    "stateAbbreviation": "MS",
+    "stateId": 51,
+    "stateName": "Mississippi"
+  },
+  {
+    "stateAbbreviation": "AS",
+    "stateId": 52,
+    "stateName": "American Samoa"
+  },
+  {
+    "stateAbbreviation": "GU",
+    "stateId": 54,
+    "stateName": "Guam"
+  },
+  {
+    "stateAbbreviation": "MP",
+    "stateId": 56,
+    "stateName": "Northern Mariana Islands"
+  },
+  {
+    "stateAbbreviation": "PR",
+    "stateId": 58,
+    "stateName": "Puerto Rico"
+  },
+  {
+    "stateAbbreviation": "VI",
+    "stateId": 60,
+    "stateName": "Virgin Islands of the U.S."
+  }
+]

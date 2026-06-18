@@ -1,0 +1,43 @@
+# --- Secrets & credentials ---
+.env
+proxy.txt
+
+# --- Scraped / generated data ---
+state_data/
+
+# --- Logs & debug output ---
+redfin_data.log
+row.json
+response.html
+sample.json
+test_*_response.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- IDE & editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
